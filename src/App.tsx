@@ -1,7 +1,7 @@
-import { Route, Routes } from 'react-router-dom';
-import Toolbar from './components/Toolbar/Toolbar';
-import Page from './pages/Page/Page';
-import Admin from './pages/Admin/Admin';
+import { Route, Routes } from "react-router-dom";
+import Toolbar from "./components/Toolbar/Toolbar";
+import Page from "./pages/Page/Page";
+import Admin from "./pages/Admin/Admin";
 
 const App = () => {
   return (
@@ -18,7 +18,7 @@ const App = () => {
         </Routes>
       </main>
     </>
-  )
+  );
 };
 
 export default App;
